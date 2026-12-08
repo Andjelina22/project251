@@ -15,6 +15,7 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.project251.R
+import com.example.project251.ui.theme.components.CategoriesRow
 import com.example.project251.ui.theme.components.HeaderSection
 import com.example.project251.ui.theme.components.SearchRow
 
@@ -33,5 +34,7 @@ fun MainScreen(){
         item{ HeaderSection() }
         item { Spacer(Modifier.height(16.dp)) }
         item { SearchRow() }
+        item { Spacer(Modifier.height(16.dp)) }
+        item { CategoriesRow() }
     }
 }
