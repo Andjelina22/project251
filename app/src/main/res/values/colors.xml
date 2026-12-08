@@ -9,5 +9,5 @@
     <color name="white">#FFFFFFFF</color>
     <color name="blue">#2f61ef</color>
     <color name="grey">#8e8e8e</color>
-    <color name="LightGrey">#f3f4f6</color>
+    <color name="lightGrey">#f3f4f6</color>
 </resources>
