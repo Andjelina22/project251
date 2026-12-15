@@ -29,6 +29,7 @@ import com.example.project251.ui.theme.components.TopBar
 import androidx.navigation.compose.rememberNavController
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
+import com.example.project251.ui.theme.components.OptionRow
 
 @Composable
 fun ProfileScreen(navController: NavController) {
@@ -83,7 +84,13 @@ fun ProfileScreen(navController: NavController) {
             }
         }
         item { Spacer(Modifier.height(24.dp)) }
-
+        item { OptionRow(title = "Account Information") }
+        item { OptionRow(title = "Security") }
+        item { OptionRow(title = "Notification") }
+        item { OptionRow(title = "Language") }
+        item { OptionRow(title = "Team & Condition") }
+        item { OptionRow(title = "Privacy Policy") }
+        item { Spacer(Modifier.height(8.dp)) }
     }
 }
 
